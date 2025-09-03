@@ -1,0 +1,12 @@
+diff --git a/dist/builders/Popover.svelte.js b/dist/builders/Popover.svelte.js
+index cb7aa717219e27d1afe166b2b1e8be7f42d271eb..c476ce089a9f40558592a090e1b35e5d49e0d006 100644
+--- a/dist/builders/Popover.svelte.js
++++ b/dist/builders/Popover.svelte.js
+@@ -162,6 +162,7 @@ export class BasePopover {
+     #popoverAttachmentKey = createAttachmentKey();
+     #popoverAttachment = (node) => {
+         // Show and hide popover based on open state
++        console.debug("[Popvoer.svelte.js] this.open:", this.open)
+         const isVisible = $derived(this.open || this.forceVisible);
+         $effect(() => {
+             const el = document.getElementById(this.ids.popover);
