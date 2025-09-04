@@ -8,9 +8,15 @@ export const schema = new Schema({
   nodes: schemaBasic.spec.nodes
     .addToEnd("foo", {
       group: "block",
+      toDOM: () => {
+        return ["div"];
+      },
     })
     .addToEnd("bar", {
       group: "block",
+      toDOM: () => {
+        return ["div"];
+      },
     }),
   marks: schemaBasic.spec.marks,
 });
